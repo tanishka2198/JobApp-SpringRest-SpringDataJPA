@@ -1,4 +1,3 @@
-# JobApp-SpringRest-SpringDataJPA
 # JobApp – Spring Boot REST API
 
 A RESTful job-portal backend built with **Spring Boot**, **Spring Data JPA** and an in-memory **H2** database. It exposes endpoints to create, read, update, delete and search job postings, and ships with a one-click endpoint to seed sample data.
